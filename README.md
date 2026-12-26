@@ -1,6 +1,6 @@
 # Kelvin6k AI Social Engine V2
 
-Production-ready backend and Next.js frontend for **Kelvin6k AI Social Engine**.
+A Next.js and FastAPI application for researching, drafting, and reviewing technical social media content at Kelvin6k. Operators review drafts and their research before publication.
 
 ## Architecture Overview
 
@@ -25,8 +25,8 @@ Supabase PostgreSQL / Storage / Realtime
 
 ## Directory Structure
 
-* [`frontend/`](file:///c:/Users/Abdullah/Documents/Social%20Media%20Automation/frontend) — Next.js 14 App Router UI
-* [`backend/`](file:///c:/Users/Abdullah/Documents/Social%20Media%20Automation/backend) — FastAPI + LangGraph Python backend
+* [`frontend/`](./frontend/) — Next.js 14 App Router UI
+* [`backend/`](./backend/) — FastAPI + LangGraph Python backend
 
 ## Running the Project
 
@@ -44,6 +44,7 @@ Swagger API documentation will be available at `http://localhost:8000/docs`.
 
 ```bash
 cd frontend
+npm install
 npm run dev
 ```
 
